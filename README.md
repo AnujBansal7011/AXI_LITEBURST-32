@@ -8,7 +8,8 @@ The design is developed using AMD/Xilinx Vivado. The block diagram below illustr
 
 ## Block Diagram
 
-https://github.com/AnujBansal7011/AXI_LITEBURST-32/blob/main/screenshots/Block%20Diagram.png
+![Block Diagram](https://github.com)
+
 
 ## Key Features
 
