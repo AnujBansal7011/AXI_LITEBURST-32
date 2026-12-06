@@ -8,8 +8,7 @@ The design is developed using AMD/Xilinx Vivado. The block diagram below illustr
 
 ## Block Diagram
 
-![Block Diagram](https://github.com)
-
+![Block Diagram](screenshots/Block%20Diagram.png)
 
 ## Key Features
 
